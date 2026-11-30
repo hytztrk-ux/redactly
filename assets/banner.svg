@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">redactly</title>
+  <desc id="d">Personal data stays on your machine. AI APIs see placeholders, you see the values.</desc>
+  <rect x="0" y="0" width="1200" height="300" rx="22" fill="#11161d"/>
+  <rect x="1.5" y="1.5" width="1197" height="297" rx="21" fill="none" stroke="#2a323d" stroke-width="3"/>
+
+  <g transform="translate(78 70)">
+    <circle cx="80" cy="80" r="80" fill="#7c5cff"/>
+    <rect x="38" y="46" width="84" height="12" rx="6" fill="#ffffff"/>
+    <rect x="38" y="70" width="84" height="22" rx="5" fill="#ffffff"/>
+    <rect x="38" y="104" width="52" height="12" rx="6" fill="#ffffff"/>
+  </g>
+
+  <text x="296" y="148" fill="#f1f4f8" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-1.5">redactly</text>
+  <text x="300" y="196" fill="#a3adba" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26">Personal data stays on your machine.</text>
+  <text x="300" y="232" fill="#a3adba" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26">AI APIs see placeholders, you see values.</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="21" font-weight="700">
+    <rect x="910" y="78" width="170" height="40" rx="9" fill="#1c1a33" stroke="#7c5cff" stroke-width="2"/>
+    <text x="995" y="105" fill="#b9a8ff" text-anchor="middle">&lt;EMAIL_1&gt;</text>
+    <rect x="950" y="130" width="160" height="40" rx="9" fill="#1c1a33" stroke="#7c5cff" stroke-width="2"/>
+    <text x="1030" y="157" fill="#b9a8ff" text-anchor="middle">&lt;TCKN_1&gt;</text>
+    <rect x="924" y="182" width="160" height="40" rx="9" fill="#1c1a33" stroke="#7c5cff" stroke-width="2"/>
+    <text x="1004" y="209" fill="#b9a8ff" text-anchor="middle">&lt;IBAN_1&gt;</text>
+  </g>
+</svg>

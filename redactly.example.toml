@@ -1,0 +1,96 @@
+# redactly configuration
+#
+# redactly masks personal data in requests to AI APIs and restores it in the
+# responses. Everything below is optional: without a config file redactly
+# uses exactly these defaults. Check a changed file with `redactly check`.
+
+# Language of messages and reports: "en" or "tr".
+# When not set, the LANG environment variable decides (tr_* means Turkish).
+# language = "en"
+
+[proxy]
+# Address of the local proxy. Keep it on 127.0.0.1 unless you know why not:
+# anyone who can reach this port can send requests with your API keys.
+listen = "127.0.0.1:8790"
+
+# Largest request or (non-streamed) response body redactly will handle, in MiB.
+max_body_mb = 32
+
+# Seconds to wait for the upstream to connect, and between two reads of a
+# response (streams can run longer than this as long as data keeps coming).
+connect_timeout_secs = 10
+read_timeout_secs = 300
+
+# What to do with request bodies that are not JSON (file uploads, audio):
+# "reject" answers 415 and sends nothing upstream; "forward" sends them
+# unmasked and records that in the log.
+non_json = "reject"
+
+# JSON keys whose string values are never scanned (model names, roles,
+# base64 media). Strings that are data URLs are always skipped.
+skip_keys = ["model", "role", "type", "id", "tool_call_id", "tool_use_id", "media_type",
+             "mime_type", "mimeType", "data", "signature", "encrypted_content",
+             "stop_reason", "finish_reason"]
+
+# Print one line per request to stderr (method, path, status, what was masked).
+log_requests = true
+
+# Routes: requests whose path starts with `prefix` go to `upstream`, with
+# the prefix removed. Point your SDK's base URL at the proxy plus the prefix,
+# for example http://127.0.0.1:8790/openai/v1 for the OpenAI SDK.
+# If you define any [[route]], only your routes are used.
+
+[[route]]
+prefix = "/openai"
+upstream = "https://api.openai.com"
+
+[[route]]
+prefix = "/anthropic"
+upstream = "https://api.anthropic.com"
+
+[[route]]
+prefix = "/gemini"
+upstream = "https://generativelanguage.googleapis.com"
+
+# Any OpenAI-compatible server works the same way, e.g. a local one:
+# [[route]]
+# prefix = "/local"
+# upstream = "http://127.0.0.1:11434"
+
+[detectors]
+# Each built-in detector can be switched off.
+tckn = true        # Turkish national ID, both check digits verified
+vkn = true         # Turkish tax number, check digit verified
+iban = true        # IBAN (TR and other countries), length and mod-97 verified
+card = true        # payment card, issuer prefix and Luhn verified
+phone_tr = true    # Turkish mobile and landline numbers
+phone_intl = true  # international numbers written with a leading +
+email = true
+ipv4 = true
+ipv6 = true
+secret = true      # API keys and tokens in well-known formats, private keys
+
+# A 10-digit number passes the VKN check one time in ten, so by default a VKN
+# is only masked when "vkn", "vergi" or "tax" appears close to it.
+vkn_require_context = true
+
+# Values that are never masked: exact strings, and regular expressions
+# matched against the detected value.
+[allow]
+values = []
+patterns = []
+# values = ["destek@ornek.com.tr"]
+# patterns = ['@ornek\.com\.tr$', '^127\.0\.0\.1$']
+
+# Your own rules. `pattern` is a regular expression (Rust regex syntax,
+# no look-around); `label` is the word used in the placeholder.
+# [[rule]]
+# name = "customer_no"
+# pattern = 'MUS-[0-9]{6}'
+# label = "CUSTOMER"
+
+[audit]
+# Append one JSON line per proxied request to this file: time, route, status
+# and how many values of each type were masked. Never the values themselves.
+enabled = true
+path = "redactly-audit.jsonl"

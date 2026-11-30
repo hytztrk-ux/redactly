@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="573" height="476" viewBox="0 0 573 476" role="img" aria-label="redactly scan finding a Turkish ID, an e-mail, a phone number, an IBAN and a card number">
+<rect width="573" height="476" rx="10" fill="#151a21"/>
+<rect x="1" y="1" width="571" height="474" rx="9" fill="none" stroke="#2a323d" stroke-width="2"/>
+<circle cx="22" cy="20" r="6" fill="#3a424d"/><circle cx="42" cy="20" r="6" fill="#3a424d"/><circle cx="62" cy="20" r="6" fill="#3a424d"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14.5">
+<text x="22" y="52" xml:space="preserve"><tspan fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">cat ticket.txt</tspan></text>
+<text x="22" y="72" xml:space="preserve"><tspan fill="#d7dce3">Müşteri: Ayşe Yılmaz (TC 10000000146)</tspan></text>
+<text x="22" y="92" xml:space="preserve"><tspan fill="#d7dce3">E-posta: ayse.yilmaz@ornek.com.tr, tel: 0532 123 45 67</tspan></text>
+<text x="22" y="112" xml:space="preserve"><tspan fill="#d7dce3">İade için IBAN: TR33 0006 1005 1978 6457 8413 26</tspan></text>
+<text x="22" y="132" xml:space="preserve"><tspan fill="#d7dce3">Kart: 4111 1111 1111 1111, sipariş #48213, tutar 1.249,90 TL</tspan></text>
+<text x="22" y="152" xml:space="preserve"><tspan fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">redactly scan ticket.txt</tspan></text>
+<text x="22" y="172" xml:space="preserve"><tspan fill="#d7dce3">LINE:COL    TYPE         LENGTH</tspan></text>
+<text x="22" y="192" xml:space="preserve"><tspan fill="#d7dce3">1:26        tckn         11</tspan></text>
+<text x="22" y="212" xml:space="preserve"><tspan fill="#d7dce3">2:10        email        24</tspan></text>
+<text x="22" y="232" xml:space="preserve"><tspan fill="#d7dce3">2:41        phone_tr     14</tspan></text>
+<text x="22" y="252" xml:space="preserve"><tspan fill="#d7dce3">3:17        iban         32</tspan></text>
+<text x="22" y="272" xml:space="preserve"><tspan fill="#d7dce3">4:7         card         19</tspan></text>
+<text x="22" y="292" xml:space="preserve"><tspan fill="#d7dce3"></tspan></text>
+<text x="22" y="312" xml:space="preserve"><tspan fill="#d7dce3">5 value(s) would be masked.</tspan></text>
+<text x="22" y="332" xml:space="preserve"><tspan fill="#d7dce3">By type:</tspan></text>
+<text x="22" y="352" xml:space="preserve"><tspan fill="#d7dce3">  card         1</tspan></text>
+<text x="22" y="372" xml:space="preserve"><tspan fill="#d7dce3">  email        1</tspan></text>
+<text x="22" y="392" xml:space="preserve"><tspan fill="#d7dce3">  iban         1</tspan></text>
+<text x="22" y="412" xml:space="preserve"><tspan fill="#d7dce3">  phone_tr     1</tspan></text>
+<text x="22" y="432" xml:space="preserve"><tspan fill="#d7dce3">  tckn         1</tspan></text>
+<text x="22" y="452" xml:space="preserve"><tspan fill="#d7dce3">Values are not shown; add --show-values to print them.</tspan></text>
+</g></svg>

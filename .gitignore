@@ -1,0 +1,15 @@
+/target
+**/*.rs.bk
+
+# Local runtime files
+/redactly.toml
+*.jsonl
+*.tmp-redactly
+map.json
+.env
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store

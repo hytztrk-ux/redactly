@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="748" height="256" viewBox="0 0 748 256" role="img" aria-label="redactly mask replacing values with placeholders and unmask restoring the original bytes">
+<rect width="748" height="256" rx="10" fill="#151a21"/>
+<rect x="1" y="1" width="746" height="254" rx="9" fill="none" stroke="#2a323d" stroke-width="2"/>
+<circle cx="22" cy="20" r="6" fill="#3a424d"/><circle cx="42" cy="20" r="6" fill="#3a424d"/><circle cx="62" cy="20" r="6" fill="#3a424d"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14.5">
+<text x="22" y="52" xml:space="preserve"><tspan fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">redactly mask ticket.txt -m map.json &gt; masked.txt</tspan></text>
+<text x="22" y="72" xml:space="preserve"><tspan fill="#d7dce3">Masked 5 value(s): card 1, email 1, iban 1, phone_tr 1, tckn 1.</tspan></text>
+<text x="22" y="92" xml:space="preserve"><tspan fill="#d7dce3">Mapping written to map.json (it contains the real values; keep it private).</tspan></text>
+<text x="22" y="112" xml:space="preserve"><tspan fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">cat masked.txt</tspan></text>
+<text x="22" y="132" xml:space="preserve"><tspan fill="#d7dce3">Müşteri: Ayşe Yılmaz (TC </tspan><tspan fill="#a993ff" font-weight="700">&lt;TCKN_1&gt;</tspan><tspan fill="#d7dce3">)</tspan></text>
+<text x="22" y="152" xml:space="preserve"><tspan fill="#d7dce3">E-posta: </tspan><tspan fill="#a993ff" font-weight="700">&lt;EMAIL_1&gt;</tspan><tspan fill="#d7dce3">, tel: </tspan><tspan fill="#a993ff" font-weight="700">&lt;PHONE_1&gt;</tspan><tspan fill="#d7dce3"></tspan></text>
+<text x="22" y="172" xml:space="preserve"><tspan fill="#d7dce3">İade için IBAN: </tspan><tspan fill="#a993ff" font-weight="700">&lt;IBAN_1&gt;</tspan><tspan fill="#d7dce3"></tspan></text>
+<text x="22" y="192" xml:space="preserve"><tspan fill="#d7dce3">Kart: </tspan><tspan fill="#a993ff" font-weight="700">&lt;CARD_1&gt;</tspan><tspan fill="#d7dce3">, sipariş #48213, tutar 1.249,90 TL</tspan></text>
+<text x="22" y="212" xml:space="preserve"><tspan fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">redactly -q unmask masked.txt -m map.json | cmp - ticket.txt &amp;&amp; echo identical</tspan></text>
+<text x="22" y="232" xml:space="preserve"><tspan fill="#d7dce3">identical</tspan></text>
+</g></svg>

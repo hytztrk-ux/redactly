@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1115" height="336" viewBox="0 0 1115 336" role="img" aria-label="A request through redactly proxy: the upstream receives placeholders, the client gets the real values back">
+<rect width="1115" height="336" rx="10" fill="#151a21"/>
+<rect x="1" y="1" width="1113" height="334" rx="9" fill="none" stroke="#2a323d" stroke-width="2"/>
+<circle cx="22" cy="20" r="6" fill="#3a424d"/><circle cx="42" cy="20" r="6" fill="#3a424d"/><circle cx="62" cy="20" r="6" fill="#3a424d"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14.5">
+<text x="22" y="52" xml:space="preserve"><tspan fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">curl -s localhost:8790/openai/v1/chat/completions -H 'content-type: application/json' \</tspan></text>
+<text x="22" y="72" xml:space="preserve"><tspan fill="#8b95a3">  </tspan><tspan fill="#ffffff" font-weight="700">  -d '{"model":"gpt-4o-mini","messages":[{"role":"user","content":"TC 10000000146, ayse@ornek.com.tr adresine yaz"}]}' \</tspan></text>
+<text x="22" y="92" xml:space="preserve"><tspan fill="#8b95a3">  </tspan><tspan fill="#ffffff" font-weight="700">  | jq -r '.choices[0].message.content'</tspan></text>
+<text x="22" y="112" xml:space="preserve"><tspan fill="#d7dce3">Echo: TC 10000000146, ayse@ornek.com.tr adresine yaz</tspan></text>
+<text x="22" y="132" xml:space="preserve"><tspan fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">tail -n 1 upstream.log   # what the upstream received</tspan></text>
+<text x="22" y="152" xml:space="preserve"><tspan fill="#d7dce3">{"model":"gpt-4o-mini","messages":[{"role":"user","content":"TC </tspan><tspan fill="#a993ff" font-weight="700">&lt;TCKN_1&gt;</tspan><tspan fill="#d7dce3">, </tspan><tspan fill="#a993ff" font-weight="700">&lt;EMAIL_1&gt;</tspan><tspan fill="#d7dce3"> adresine yaz"}]}</tspan></text>
+<text x="22" y="172" xml:space="preserve"><tspan fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">redactly stats</tspan></text>
+<text x="22" y="192" xml:space="preserve"><tspan fill="#d7dce3">Audit log: redactly-audit.jsonl</tspan></text>
+<text x="22" y="212" xml:space="preserve"><tspan fill="#d7dce3">Requests:                    1</tspan></text>
+<text x="22" y="232" xml:space="preserve"><tspan fill="#d7dce3">  with masked values:        1</tspan></text>
+<text x="22" y="252" xml:space="preserve"><tspan fill="#d7dce3">Period:                      2026-11-30T07:45:48Z to 2026-11-30T07:45:48Z</tspan></text>
+<text x="22" y="272" xml:space="preserve"><tspan fill="#d7dce3">Masked values by type:</tspan></text>
+<text x="22" y="292" xml:space="preserve"><tspan fill="#d7dce3">  email        1</tspan></text>
+<text x="22" y="312" xml:space="preserve"><tspan fill="#d7dce3">  tckn         1</tspan></text>
+</g></svg>
