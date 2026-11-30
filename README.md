@@ -278,3 +278,7 @@ is the most useful thing you can send.
 ## License
 
 [MIT](LICENSE) © The redactly contributors
+
+---
+
+<p align="center"><sub>Built and maintained at <a href="https://nexnexus.com">NEXNEXUS</a>.</sub></p>
