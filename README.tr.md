@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <b>Türkçe</b>
+  <a href="README.md">English</a> · <b>Türkçe</b> · <a href="README.zh-CN.md">简体中文</a>
 </p>
 
 ---
@@ -126,7 +126,7 @@ upstream = "http://127.0.0.1:11434"
   aynen geçer.
 - **JSON, JSON olarak kalır:** yalnızca metin değerleri değişir; anahtarlar,
   sayılar (basamağı basamağına) ve anahtar sırası korunur. `<` işaretini
-  `<` olarak kaçışlayan yanıtlar da geri açılır. Maskelenecek bir şey
+  `\u003c` olarak kaçışlayan yanıtlar da geri açılır. Maskelenecek bir şey
   içermeyen istekler bayt bayt değişmeden iletilir.
 - **Şüphede kapalı kalır:** JSON ya da metin olmayan istek gövdeleri (dosya
   yüklemeleri, ses) varsayılan olarak taranmadan gönderilmek yerine 415 ile

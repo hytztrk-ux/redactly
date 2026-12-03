@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="README.tr.md">Türkçe</a>
+  <b>English</b> · <a href="README.tr.md">Türkçe</a> · <a href="README.zh-CN.md">简体中文</a>
 </p>
 
 ---
@@ -124,7 +124,7 @@ upstream = "http://127.0.0.1:11434"
   is held back until it is complete; events that need no change are passed
   through byte for byte.
 - **JSON stays JSON:** only string values are changed; keys, numbers (exact
-  digits) and key order are kept. Responses that escape `<` as `<` are
+  digits) and key order are kept. Responses that escape `<` as `\u003c` are
   restored too. Requests with nothing to mask are forwarded unchanged, byte
   for byte.
 - **Fails closed:** a request body that is not JSON or text (file uploads,
